@@ -67,7 +67,7 @@ for tx, top in [(40,55),(46,57),(128,54),(272,45)]:  # columns
     rect(l, tx, top, 3, 64 - top, far); rect(l, tx - 1, top + 3, 5, 1, far); rect(l, tx - 1, top + 9, 5, 1, far)
     l[tx + 1, top + 5] = lit
 rect(l, 40, 60, 9, 1, far)
-rect(l, 150, 46, 2, 18, far)  # flare stack
+rect(l, 161, 46, 2, 18, far)  # flare stack
 for _ in range(22):
     p = (random.randrange(GW), random.randrange(60, 63))
     if p in l: l[p] = '#b9702f'
@@ -78,7 +78,7 @@ for k, shape in enumerate([['.o..','.oo.','oyyo','.yy.'], ['..o.','.oo.','.yyo',
     l = layer()
     for j, row in enumerate(shape):
         for i, ch in enumerate(row):
-            if ch != '.': l[149 + i, 42 + j] = {'o': '#f26a1b', 'y': '#ffd66b'}[ch]
+            if ch != '.': l[160 + i, 42 + j] = {'o': '#f26a1b', 'y': '#ffd66b'}[ch]
     vals = '1;0' if k == 0 else '0;1'
     emit(l, inner=f'<animate attributeName="opacity" calcMode="discrete" values="{vals}" dur=".5s" repeatCount="indefinite"/>')
 
@@ -159,7 +159,7 @@ for pts, c in [([t,ur,m,ul], '#1a1a1a'), ([ul,m,b,ll], '#121212'), ([m,ur,lr,b],
     out.append(f'<polygon points="{fmt(pts)}" fill="{c}"/>')
 
 text('HYDROCARBON', 104, 198, 108, 500, '#ffffff')
-text('FORGE', 44, 200, 158, 496, '#ffffff')
-text('GAMES, MODS AND TINY TOOLS', 24, 200, 196, 330, '#c9b8cf')
+text('FORGE', 54, 325, 160, 246, '#ffffff')
+text('GAMES, MODS AND TINY TOOLS', 24, 283, 200, 330, '#c9b8cf')
 
 (Path(__file__).parent / 'profile' / 'forge-banner.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">\n' + '\n'.join(out) + '\n</svg>\n')

@@ -1,4 +1,4 @@
-<p align="center"><img src="forge-banner.svg" alt="Hydrocarbon Forge: the hexagon logo, and a glowing cube on an anvil before a pixel-art refinery at dusk" width="100%"></p>
+<p align="center"><img src="forge-banner.svg?v=2" alt="Hydrocarbon Forge: the hexagon logo, and a glowing cube on an anvil before a pixel-art refinery at dusk" width="100%"></p>
 
 <p align="center"><b>Games, mods and tiny tools.</b><br>
 Built hands-on. Browse the repos below.</p>
