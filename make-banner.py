@@ -1,4 +1,4 @@
-# Builds profile/banner.svg: python3 make-banner.py
+# Builds profile/forge-banner.svg: python3 make-banner.py
 import math, random
 from pathlib import Path
 from fontTools.ttLib import TTFont
@@ -162,4 +162,4 @@ text('HYDROCARBON', 104, 198, 108, 500, '#ffffff')
 text('FORGE', 44, 200, 158, 496, '#ffffff')
 text('GAMES, MODS AND TINY TOOLS', 24, 200, 196, 330, '#c9b8cf')
 
-(Path(__file__).parent / 'profile' / 'banner.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">\n' + '\n'.join(out) + '\n</svg>\n')
+(Path(__file__).parent / 'profile' / 'forge-banner.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">\n' + '\n'.join(out) + '\n</svg>\n')
