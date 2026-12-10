@@ -1,11 +1,10 @@
-<p align="center"><img src="banner.svg" alt="Hydrocarbon Forge: a pixel-art Claude buddy, an oil drop and a forge flame on a dark-to-amber sky" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Hydrocarbon Forge: the hexagon logo, and a glowing cube on an anvil before a pixel-art refinery at dusk" width="100%"></p>
 
-<p align="center"><b>Games, mods and tiny tools, forged with Claude.</b><br>
-Built hands-on with Claude Code. Browse the repos below.</p>
+<p align="center"><b>Games, mods and tiny tools.</b><br>
+Built hands-on. Browse the repos below.</p>
 
 <p align="center">
-<img alt="built with: Claude Code" src="https://img.shields.io/badge/built_with-Claude_Code-d97757">
-<img alt="public repos: 24" src="https://img.shields.io/badge/public_repos-24-ff9a3c">
+<img alt="public repos: 4" src="https://img.shields.io/badge/public_repos-4-ff9a3c">
 <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-blue">
 </p>
 
@@ -49,7 +48,7 @@ A Fabric mod for Minecraft 26.3. Build a server rack, load it with mods and plug
 ## 🛠️ Forged with
 
 <p>
-<img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-d97757?logo=anthropic&logoColor=white">
+<img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-555555?logo=anthropic&logoColor=white">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
 <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white">
 <img alt="Electron" src="https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white">
