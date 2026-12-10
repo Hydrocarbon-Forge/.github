@@ -108,6 +108,7 @@
 <rect x="920" y="160" width="4" height="4" fill="#fff0b3"><animateTransform attributeName="transform" type="translate" values="33 9;-85 -22" dur="2.19s" begin="-0.13s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" dur="2.19s" begin="-1.60s" repeatCount="indefinite"/></rect>
 <rect x="980" y="76" width="6.0" height="6.0" fill="#ffd66b"><animateTransform attributeName="transform" type="translate" values="4 81;-1 -20" dur="2.39s" begin="-0.48s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" dur="2.39s" begin="-0.76s" repeatCount="indefinite"/></rect>
 <polygon points="108.0,25.0 166.0,58.5 166.0,125.5 108.0,159.0 50.0,125.5 50.0,58.5" fill="#fff"/>
+<polygon points="108.0,56.5 138.7,74.2 138.7,109.8 108.0,127.5 77.3,109.8 77.3,74.2" fill="#121212"/>
 <polygon points="108.0,56.5 138.7,74.2 108.0,92.0 77.3,74.2" fill="#1a1a1a"/>
 <polygon points="77.3,74.2 108.0,92.0 108.0,127.5 77.3,109.8" fill="#121212"/>
 <polygon points="108.0,92.0 138.7,74.2 138.7,109.8 108.0,127.5" fill="#0a0a0a"/>

@@ -155,6 +155,8 @@ mx, my = 108, 92
 fmt = lambda p: ' '.join(f'{x:.1f},{y:.1f}' for x, y in p)
 out.append(f'<polygon points="{fmt(hexpts(mx,my,67))}" fill="#fff"/>')
 t,ur,lr,b,ll,ul = hexpts(mx,my,35.5); m = (mx,my)
+# dark base under the faces, so the white hexagon can't show through their shared edges
+out.append(f'<polygon points="{fmt(hexpts(mx,my,35.5))}" fill="#121212"/>')
 for pts, c in [([t,ur,m,ul], '#1a1a1a'), ([ul,m,b,ll], '#121212'), ([m,ur,lr,b], '#0a0a0a')]:
     out.append(f'<polygon points="{fmt(pts)}" fill="{c}"/>')
 
